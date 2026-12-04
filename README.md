@@ -17,6 +17,7 @@ Tarayıcıda çalışan, Türkçe ve ücretsiz mini tycoon oyunu. Sahil kasabana
 - Sağdaki dükkânlardan birini seç, sonra 3D adadaki boş parsele tıklayarak inşa et.
 - Sahneyi fareyle sürükleyerek döndür; tekerlek veya `+`/`−` düğmeleriyle yakınlaştır.
 - Dükkân modeline tıklayarak yükselt; yükseltmeler günlük kazancı artırır.
+- Kilitli parsellere tıklayarak genişletme alanını görüntüle; 480 ve 1.100 ₺ karşılığında iki aşamada 11 yeni kullanılabilir parsel aç.
 - Kasaban her 12 saniyede bir oyun günü geçirir. Üç işletme kurarak hedefi tamamla ve ödül kazan.
 - İlerlemen tarayıcındaki `localStorage` alanına otomatik kaydedilir; sıfırlama düğmesi mevcut kaydı siler.
 
